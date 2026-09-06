@@ -1,0 +1,8 @@
+# 忽略压缩包（源码已解压为目录，无需重复保存）
+*.zip
+*.rar
+*.7z
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini

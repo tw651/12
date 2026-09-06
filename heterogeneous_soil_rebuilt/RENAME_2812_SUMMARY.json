@@ -1,0 +1,11 @@
+{
+  "renaming_start_id": 2812,
+  "renaming_end_id": 3425,
+  "recovered_label_rows": 614,
+  "prediction_usable_images_and_labels": 569,
+  "clutter_eval_raw_clean_pairs": 568,
+  "raw_image_files_after_rename": 569,
+  "clean_image_files_after_rename": 568,
+  "mapping_file": "C:\\A-shuju\\heterogeneous_soil_rebuilt\\labels\\heterogeneous_id_mapping_2812_start.csv",
+  "note": "All generated labels and copied images are renamed from 2812 upward. Original source files under Desktop are unchanged."
+}
