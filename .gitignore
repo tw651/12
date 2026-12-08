@@ -6,3 +6,19 @@
 # Windows 系统文件
 Thumbs.db
 Desktop.ini
+
+# 由 gitbot 补充
+.DS_Store
+desktop.ini
+*.log
+*.tmp
+*.swp
+*~
+.env
+.env.*
+!.env.example
+*.bak
+*.orig
+.idea/
+.vscode/
+*.code-workspace
